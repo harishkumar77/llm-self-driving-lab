@@ -1,0 +1,19 @@
+# Where the robot parks in front of each station (map frame).
+# x, y in meters, yaw in radians (1.57 = facing +y, -1.57 = facing -y).
+stations:
+  storage:
+    x: -3.9
+    y: 1.9
+    yaw: 1.57
+  dosing:
+    x: 3.9
+    y: 1.9
+    yaw: 1.57
+  furnace:
+    x: 3.9
+    y: -1.9
+    yaw: -1.57
+  analysis:
+    x: -3.9
+    y: -1.9
+    yaw: -1.57
